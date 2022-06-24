@@ -15,10 +15,6 @@ asdsa
 **Negrita**  
 _Cursiva_  
   
->[!NOTE]
->  Así puedo agregar un warning.  
->This is a standard NOTE block.
-  
   
 ## Como agregar enlaces.  
   
@@ -35,3 +31,12 @@ Para dividir el texto en formato MD en párrafos o terminar la linea  lo hago co
 Sí quiero agregar imagenes del ordenador tengo que hacerlo manualmente, arrastro la foto aquí al editor.   
 ![descarga](https://user-images.githubusercontent.com/108132408/175608949-00b5e1ad-5926-4c52-8c7b-16cdad0f1940.png)
 
+## Agregar bloques de código.
+  
+Esto se debe hacer con comillas invertidas ``
+Esto es una linea de código `inline code`
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+``` 
