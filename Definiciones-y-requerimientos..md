@@ -1,6 +1,2 @@
 sdfsdfdsf
-sdf
-ds
-fdsf
-ds
-fsd
+# Especificaciones mínimas del sistema
