@@ -13,7 +13,7 @@ asdsa
 ## Tipos de letras.  
   
 **Negrita**  
-_Cursiva_  
+_Cursiva_  [!NOTE]
   
 ## Como agregar enlaces.  
   
