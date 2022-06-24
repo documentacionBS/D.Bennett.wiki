@@ -1,21 +1,26 @@
 asdsdfsdfdsf
 asdsa
 
-# Especificaciones mínimas del sistema
-asdas
-asd
-as
+# Guía de MD.  
+## Color de las letras.  
+  
 ```diff
 - text in red
 + text in green
 ! _text_ in orange_
 # text in gray
-```
-
+```  
+## Tipos de letras.  
+  
 **Negrita**  
 _Cursiva_  
+  
+## Como agregar enlaces.  
+  
 [Visit the guide of MD](https://www.markdowntutorial.com/lesson/3/)  
 Sí no le parece suficiente por favor vea el siguiente enlace: [guía de MD en Adobe](https://experienceleague.adobe.com/docs/contributor/contributor-guide/writing-essentials/markdown.html?lang=es)  
+  
+## Como poner imagenes.  
   
 Poner la imagen de un enlace.  
 ![Guía de MD](https://octodex.github.com/images/bannekat.png)  
