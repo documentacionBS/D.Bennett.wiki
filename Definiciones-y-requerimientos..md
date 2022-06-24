@@ -23,7 +23,8 @@ Sí no le parece suficiente por favor vea el siguiente enlace: [guía de MD en A
   
 ## Como poner imagenes.  
   
-Poner la imagen de un enlace.  
+Poner la imagen de un enlace. 
+ 
 ![Guía de MD](https://octodex.github.com/images/bannekat.png)  
 
 Para dividir el texto en formato MD en párrafos o terminar la linea  lo hago con dos espacios.  
