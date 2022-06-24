@@ -13,7 +13,12 @@ asdsa
 ## Tipos de letras.  
   
 **Negrita**  
-_Cursiva_  [!NOTE]
+_Cursiva_  
+  
+>[!NOTE]
+>  Así puedo agregar un warning.  
+>This is a standard NOTE block.
+  
   
 ## Como agregar enlaces.  
   
