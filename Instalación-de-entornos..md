@@ -6,7 +6,7 @@ En el siguiente apartado se explicara el proceso de instalación de todos los en
   
 1) WampServer
   
-Para descargar este software puede ingresar a la pagina oficial de [WampServer](https://www.wampserver.com/en/).
+Para descargar este software puede ingresar a la pagina oficial de [WampServer](https://www.wampserver.com/en/). Recuerde que debe de tener claro que versión ejecuta su ordenador.
 
 [![Alt text for your video](http://img.youtube.com/vi/T-D1KVIuvjA/0.jpg)](http://www.youtube.com/watch?v=T-D1KVIuvjA)
 
