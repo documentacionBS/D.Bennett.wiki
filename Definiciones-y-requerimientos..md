@@ -7,14 +7,16 @@ asdsa
 ```diff
 - text in red
 + text in green
-! _text_ in orange_
+! text in orange_
 # text in gray
 ```  
 ## Tipos de letras.  
   
 **Negrita**  
+*text*  
+***bold and italica***   
 _Cursiva_  
-  
+    
   
 ## Como agregar enlaces.  
   
