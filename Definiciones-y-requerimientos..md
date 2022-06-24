@@ -20,4 +20,8 @@ Sí no le parece suficiente por favor vea el siguiente enlace: [guía de MD en A
 Poner la imagen de un enlace.  
 ![Guía de MD](https://octodex.github.com/images/bannekat.png)  
 
-Para dividir el texto en formato MD en párrafos o terminar la linea  lo hago con dos espacios 
+Para dividir el texto en formato MD en párrafos o terminar la linea  lo hago con dos espacios.  
+  
+Sí quiero agregar imagenes del ordenador tengo que hacerlo manualmente, arrastro la foto aquí al editor.   
+![descarga](https://user-images.githubusercontent.com/108132408/175608949-00b5e1ad-5926-4c52-8c7b-16cdad0f1940.png)
+
