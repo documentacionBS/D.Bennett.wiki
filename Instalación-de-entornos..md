@@ -11,5 +11,4 @@ Para descargar este software puede ingresar a la pagina oficial de [WampServer](
 [![Alt text for your video](http://img.youtube.com/vi/T-D1KVIuvjA/0.jpg)](http://www.youtube.com/watch?v=T-D1KVIuvjA)
 
 Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)
-dcg
 
