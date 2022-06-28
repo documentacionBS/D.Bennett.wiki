@@ -4,7 +4,7 @@ En el siguiente apartado se explicara el proceso de instalación de todos los en
 - ES IMPORTANTE TENER EN CUENTA QUE ESTOS ENTORNOS SE DEBEN INSTALAR EN EL ORDEN EXPUESTO A CONTINUACION: 
 ```
   
-1) WampServer
+***1) WampServer***
   
 Para descargar este software puede ingresar a la pagina oficial de [WampServer](https://www.wampserver.com/en/). Recuerde que debe de tener claro que versión ejecuta su ordenador.
 
