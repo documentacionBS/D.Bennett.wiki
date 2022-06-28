@@ -19,5 +19,15 @@ Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatori
 A continuación se deja un video con los pasos a seguir:  
   
 [![image](https://user-images.githubusercontent.com/108347770/176237800-ace84dac-02f1-4b8f-ac30-e2a4dc5de8b2.png)](https://www.youtube.com/watch?v=zw8j5lJmcqg)
+  
+  
+***3) php v7.2***  
+  
+Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
+
+***4) Composer v 1.1***  
+  
+Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)
+
 
 
