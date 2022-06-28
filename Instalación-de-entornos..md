@@ -14,7 +14,7 @@ Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar 
   
 ***2) Node Js v 10.16.3***  
   
-Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatoriamente debe de ser la versión 10.16.3,esta descarga la podemos hacer [en este enlace.](https://nodejs.org/es/) Para descargar nvm en Windows podemos hacerlo desde [este repositorio de GitHub.](https://github.com/coreybutler/nvm-windows).
+Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatoriamente debe de ser la versión 10.16.3,esta descarga la podemos hacer [en este enlace.](https://nodejs.org/es/) Para descargar nvm en Windows podemos hacerlo desde este [repositorio de GitHub.](https://github.com/coreybutler/nvm-windows).
   
 A continuación se deja un video con los pasos a seguir:  
   
