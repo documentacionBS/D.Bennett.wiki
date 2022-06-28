@@ -1,7 +1,7 @@
   
 En el siguiente apartado se explicara el proceso de instalación de todos los entornos expuestos en la introducción. 
 ```diff
-- ES IMPORTANTE TENER EN CUENTA QUE ESTOS ENTORNOS SE DEBEN INSTALAR EN EL ORDEN EXPUESTO A CONTINUACION: 
+- ES IMPORTANTE TENER EN CUENTA QUE ESTOS ENTORNOS SE DEBEN INSTALAR EN EL ORDEN EXPUESTO A CONTINUACIÓN: 
 ```
   
 ***1) WampServer***
