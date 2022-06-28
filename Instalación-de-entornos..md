@@ -10,5 +10,9 @@ Para descargar este software puede ingresar a la pagina oficial de [WampServer](
 
 [![image](https://user-images.githubusercontent.com/108347770/176199594-41f229c9-a356-45b8-b70b-95dcc17fe170.png)](https://www.youtube.com/watch?v=NE1yoxYR8Rw)
 
-Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace.](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)
+Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace.](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)  
+  
+***2) Node Js v 10.16.3***  
+  
+Para hacer la instalación de Node Js
 
