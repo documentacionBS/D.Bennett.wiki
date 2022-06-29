@@ -14,9 +14,11 @@ Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar 
   
 ***Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: ***
   
+- [ ] Descar el addon de la version que necesita con este enlace http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.17.exe.  
+Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe.  
+- [ ] Ejecuta el instalador. 
+- [ ] Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
 
-- [ ] https://github.com/octo-org/octo-repo/issues/740
-- [ ] Add delight to the experience when all tasks are complete :tada:
   
 ***2) Node Js v 10.16.3***  
   
