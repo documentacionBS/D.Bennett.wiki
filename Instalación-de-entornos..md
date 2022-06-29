@@ -12,6 +12,12 @@ Para descargar este software puede ingresar a la pagina oficial de [WampServer](
 
 Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace.](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)  
   
+***Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: ***
+  
+
+- [ ] https://github.com/octo-org/octo-repo/issues/740
+- [ ] Add delight to the experience when all tasks are complete :tada:
+  
 ***2) Node Js v 10.16.3***  
   
 Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatoriamente debe de ser la versión 10.16.3,esta descarga la podemos hacer [en este enlace.](https://nodejs.org/es/) Para descargar nvm en Windows podemos hacerlo desde este [repositorio de GitHub.](https://github.com/coreybutler/nvm-windows).
