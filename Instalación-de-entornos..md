@@ -4,7 +4,7 @@ En el siguiente apartado se explicara el proceso de instalación de todos los en
 - ES IMPORTANTE TENER EN CUENTA QUE ESTOS ENTORNOS SE DEBEN INSTALAR EN EL ORDEN EXPUESTO A CONTINUACIÓN: 
 ```
   
-***1) WampServer***
+# ***1) WampServer***
   
 Para descargar este software puede ingresar a la pagina oficial de [WampServer](https://www.wampserver.com/en/). Recuerde que debe de tener claro que versión ejecuta su ordenador.
 
@@ -20,7 +20,7 @@ Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe.
 - [ ] Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
 
   
-***2) Node Js v 10.16.3***  
+# ***2) Node Js v 10.16.3***  
   
 Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatoriamente debe de ser la versión 10.16.3,esta descarga la podemos hacer [en este enlace.](https://nodejs.org/es/) Para descargar nvm en Windows podemos hacerlo desde este [repositorio de GitHub.](https://github.com/coreybutler/nvm-windows).
   
@@ -29,7 +29,7 @@ A continuación se deja un video con los pasos a seguir:
 [![image](https://i9.ytimg.com/vi_webp/zw8j5lJmcqg/mqdefault.webp?v=62bb32df&sqp=CMzY-5UG&rs=AOn4CLCPRuCoFn5rS7Lite5NryclP44ADw)](https://www.youtube.com/watch?v=zw8j5lJmcqg)
   
   
-***3) php v7.2***  
+# ***3) php v7.2***  
   
 Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
   
@@ -43,7 +43,7 @@ Para descargar una versión anterior de php debemos ingresar en [este enlace](ht
 [![image](https://i9.ytimg.com/vi_webp/pkevrpqefnw/mqdefault.webp?sqp=CPja-5UG&rs=AOn4CLCnc_0OH437Ygfx5MZKrWkJwv9bSw)](https://www.youtube.com/watch?v=pkevrpqefnw)
   
 
-***4) Composer v 1.1***  
+# ***4) Composer v 1.1***  
   
 Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)  
 Para usar una versión especifica de composer lo pueden hacer con el siguiente comando desde el cmd:
