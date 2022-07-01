@@ -50,4 +50,10 @@ Para usar una versión especifica de composer lo pueden hacer con el siguiente c
 composer self-update 1.10.22
 
 
-
+# **Errores frecuentes**
+  
+En el momento de ejecutar el composer, es importante ejecutar el comando composer diagnose para conocer el estado de la aplicación, en este paso es común encontrarse con el siguiente error:  
+  
+![image](https://user-images.githubusercontent.com/108347770/176926966-4d5aa59d-18e7-4870-824e-60f499f78419.png)
+  
+Una posible solución para este error 1416f086: SSL routines  
