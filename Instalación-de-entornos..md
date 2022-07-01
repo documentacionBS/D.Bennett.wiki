@@ -45,7 +45,9 @@ Para descargar una versión anterior de php debemos ingresar en [este enlace](ht
 
 ***4) Composer v 1.1***  
   
-Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)
+Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)  
+Para usar una versión especifica de composer lo pueden hacer con el siguiente comando desde el cmd:
+composer self-update 1.10.22
 
 
 
