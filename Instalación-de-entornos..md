@@ -31,7 +31,14 @@ A continuación se deja un video con los pasos a seguir:
   
 ***3) php v7.2***  
   
-Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
+- [ ] Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
+  
+- [ ] Cuando descargue el archivo comprimido, se debe descomprimir y cambiarle el nombre (con este formato: php7.8.3), posteriormente lo copiamos al disco local C: y posteriormente copiamos la dirección de nuestra carpeta php, para agregarla a la variables de entorno.
+  
+- [ ] Abrimos las variables de entorno de nuestro sistema operativo, en el apartado de variables del sistema buscamos la variable path y le damos editar, esto nos abre una nueva ventana emergente, ahí debemos darle nuevo y copiar la dirección de la carpeta php que creamos en el disco local C:.
+  
+- [ ] Desde el cmd ejecutamos el comando php -v para validar la versión que instalamos.
+  
 
 ***4) Composer v 1.1***  
   
