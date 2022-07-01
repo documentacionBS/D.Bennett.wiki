@@ -56,4 +56,5 @@ En el momento de ejecutar el composer, es importante ejecutar el comando compose
   
 ![image](https://user-images.githubusercontent.com/108347770/176926966-4d5aa59d-18e7-4870-824e-60f499f78419.png)
   
-Una posible solución para este error 1416f086: SSL routines  
+Una posible solución para este error 1416f086: SSL routines  es simular el certificado desde la carpeta del WampServer que se encuentra en nuestro disco local C:, esto se puede hacer agregando el siguiente archivo. A continuación se muestra el paso a paso:
+
