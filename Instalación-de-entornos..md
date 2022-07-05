@@ -59,3 +59,6 @@ En el momento de ejecutar el composer, es importante ejecutar el comando compose
 Una posible solución para este error 1416f086: SSL routines  es simular el certificado desde la carpeta del WampServer que se encuentra en nuestro disco local C:, esto se puede hacer agregando el siguiente archivo. A continuación se muestra el paso a paso:
 
 Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/cacert.pem) que se muestra en el video
+  
+[![image](https://user-images.githubusercontent.com/108347770/177407147-632aa74a-9c67-4b12-bee3-e5bb7267cb5e.png)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
+
