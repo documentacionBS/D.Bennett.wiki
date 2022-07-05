@@ -26,7 +26,7 @@ Para instalar Node Js debemos tener en cuenta la versión, puesto que obligatori
   
 A continuación se deja un video con los pasos a seguir:  
   
-[![image](https://i9.ytimg.com/vi_webp/zw8j5lJmcqg/mqdefault.webp?v=62bb32df&sqp=CMzY-5UG&rs=AOn4CLCPRuCoFn5rS7Lite5NryclP44ADw)](https://www.youtube.com/watch?v=zw8j5lJmcqg)
+[![image](https://user-images.githubusercontent.com/108347770/177323799-c3af27ab-e08e-46b8-b4bd-885d4058f076.png)](https://www.youtube.com/watch?v=zw8j5lJmcqg)
   
   
 # ***3) php v7.2***  
