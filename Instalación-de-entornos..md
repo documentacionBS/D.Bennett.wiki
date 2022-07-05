@@ -40,7 +40,7 @@ Para descargar una versión anterior de php debemos ingresar en [este enlace](ht
 - [ ] Desde el cmd ejecutamos el comando php -v para validar la versión que instalamos.
 
   
-[![image](https://i9.ytimg.com/vi_webp/pkevrpqefnw/mqdefault.webp?sqp=CPja-5UG&rs=AOn4CLCnc_0OH437Ygfx5MZKrWkJwv9bSw)](https://www.youtube.com/watch?v=pkevrpqefnw)
+[![image](https://user-images.githubusercontent.com/108347770/177323921-c4d10c1c-ac4f-4f31-9a94-38a456f96bb7.png)](https://www.youtube.com/watch?v=pkevrpqefnw)
   
 
 # ***4) Composer v 1.1***  
