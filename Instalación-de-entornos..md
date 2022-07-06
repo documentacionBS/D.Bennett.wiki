@@ -12,13 +12,13 @@ Para descargar este software puede ingresar a la pagina oficial de [WampServer](
 
 Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace.](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)  
   
-*** Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: ***
+ Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: 
   
-- [ ] Descar el addon de la version que necesita con este enlace http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.17.exe  
+* Descar el addon de la version que necesita con este enlace http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.17.exe  
 Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe del enlace, es decir que debería quedar así:  
 http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.0.exe  
-- [ ] Ejecuta el instalador. 
-- [ ] Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
+* Ejecuta el instalador. 
+* Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
 
   
 # ***2) Node Js v 10.16.3***  
@@ -55,11 +55,11 @@ npm install -g @angular/cli@8
   
 Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
   
-- [ ] Cuando descargue el archivo comprimido, se debe descomprimir y cambiarle el nombre (con este formato: php7.8.3), posteriormente lo copiamos al disco local C: y posteriormente copiamos la dirección de nuestra carpeta php, para agregarla a la variables de entorno.
+* Cuando descargue el archivo comprimido, se debe descomprimir y cambiarle el nombre (con este formato: php7.8.3), posteriormente lo copiamos al disco local C: y posteriormente copiamos la dirección de nuestra carpeta php, para agregarla a la variables de entorno.
   
-- [ ] Abrimos las variables de entorno de nuestro sistema operativo, en el apartado de variables del sistema buscamos la variable path y le damos editar, esto nos abre una nueva ventana emergente, ahí debemos darle nuevo y copiar la dirección de la carpeta php que creamos en el disco local C:.
+* Abrimos las variables de entorno de nuestro sistema operativo, en el apartado de variables del sistema buscamos la variable path y le damos editar, esto nos abre una nueva ventana emergente, ahí debemos darle nuevo y copiar la dirección de la carpeta php que creamos en el disco local C:.
   
-- [ ] Desde el cmd ejecutamos el comando `php -v` para validar la versión que instalamos.
+* Desde el cmd ejecutamos el comando `php -v` para validar la versión que instalamos.
 
   
 [![image](https://user-images.githubusercontent.com/108347770/177323921-c4d10c1c-ac4f-4f31-9a94-38a456f96bb7.png)](https://www.youtube.com/watch?v=pkevrpqefnw)
@@ -75,6 +75,8 @@ composer self-update 1.10.22
 
 # **Errores frecuentes**
   
+## Error 1416f086 SSL  
+  
 En el momento de ejecutar el composer, es importante ejecutar el comando composer diagnose para conocer el estado de la aplicación, en este paso es común encontrarse con el siguiente error:  
   
 ![image](https://user-images.githubusercontent.com/108347770/176926966-4d5aa59d-18e7-4870-824e-60f499f78419.png)
@@ -85,5 +87,5 @@ Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/
   
 [![image](https://user-images.githubusercontent.com/108347770/177407147-632aa74a-9c67-4b12-bee3-e5bb7267cb5e.png)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
   
-- Ajustar la memoria de php  
+## Ajustar la memoria de php  
 Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que nos indica que se supero el límite de memoria asignado para php solo debemos ir al php.ini y buscar memory_limit y ajustarlo. 
