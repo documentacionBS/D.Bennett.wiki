@@ -12,10 +12,11 @@ Para descargar este software puede ingresar a la pagina oficial de [WampServer](
 
 Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar los redistributables [en este enlace.](https://www.softpedia.com/get/System/System-Miscellaneous/VC-Redist-Installer.shtml)  
   
-***Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: ***
+*** Sí necesita agregar una versión diferente a WampServer puede realizar los siguientes pasos: ***
   
-- [ ] Descar el addon de la version que necesita con este enlace http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.17.exe.  
-Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe.  
+- [ ] Descar el addon de la version que necesita con este enlace http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.17.exe  
+Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe del enlace, es decir que debería quedar así:  
+http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.0.exe  
 - [ ] Ejecuta el instalador. 
 - [ ] Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
 
@@ -28,17 +29,29 @@ A continuación se deja un video con los pasos a seguir:
   
 [![image](https://user-images.githubusercontent.com/108347770/177323799-c3af27ab-e08e-46b8-b4bd-885d4058f076.png)](https://www.youtube.com/watch?v=zw8j5lJmcqg)
   
-# ***Angular v8***  
+# 3) ***Angular v8***  
   
 La instalación de angular se hace directamente desde el cmd con los siguientes comandos:  
-- `npm install -g @angular/cli` este comando nos va a instalar la última versión estable de angular, sí deseamos una versión en específico se puede  hacer  
-así `npm install -g @angular/cli@8`
+- Este comando nos va a instalar la última versión estable de angular:   
+~~~ 
+npm install -g @angular/cli
+~~~  
 
-![image](https://user-images.githubusercontent.com/108347770/177549634-5959678d-dd79-4c5d-b586-0795742c2bb8.png)  
-![image](https://user-images.githubusercontent.com/108347770/177549686-a0066463-6c32-40eb-b287-671c8f02bf4f.png)  
-Vemos que con el `ng v` nos muestra la versión de angular y la versión de Node.
+- Sí deseamos una versión en específico se puede  hacer así:  
+ 
+~~~
+npm install -g @angular/cli@8
+~~~  
   
-# ***3) php v7.2***  
+- Así se ve la instalación desde el cmd:  
+  
+![image](https://user-images.githubusercontent.com/108347770/177549634-5959678d-dd79-4c5d-b586-0795742c2bb8.png)  
+* Con `ng v` nos muestra la versión de angular y la versión de Node.
+   
+![image](https://user-images.githubusercontent.com/108347770/177549686-a0066463-6c32-40eb-b287-671c8f02bf4f.png)  
+
+  
+# ***4) php v7.2***  
   
 Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
   
@@ -46,18 +59,19 @@ Para descargar una versión anterior de php debemos ingresar en [este enlace](ht
   
 - [ ] Abrimos las variables de entorno de nuestro sistema operativo, en el apartado de variables del sistema buscamos la variable path y le damos editar, esto nos abre una nueva ventana emergente, ahí debemos darle nuevo y copiar la dirección de la carpeta php que creamos en el disco local C:.
   
-- [ ] Desde el cmd ejecutamos el comando php -v para validar la versión que instalamos.
+- [ ] Desde el cmd ejecutamos el comando `php -v` para validar la versión que instalamos.
 
   
 [![image](https://user-images.githubusercontent.com/108347770/177323921-c4d10c1c-ac4f-4f31-9a94-38a456f96bb7.png)](https://www.youtube.com/watch?v=pkevrpqefnw)
   
 
-# ***4) Composer v 1.1***  
+# ***5) Composer v 1.1***  
   
 Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)  
 Para usar una versión especifica de composer lo pueden hacer con el siguiente comando desde el cmd:  
-`composer self-update 1.10.22`
-
+~~~
+composer self-update 1.10.22
+~~~
 
 # **Errores frecuentes**
   
