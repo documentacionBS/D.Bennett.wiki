@@ -33,6 +33,10 @@ A continuación se deja un video con los pasos a seguir:
 La instalación de angular se hace directamente desde el cmd con los siguientes comandos:  
 - `npm install -g @angular/cli` este comando nos va a instalar la última versión estable de angular, sí deseamos una versión en específico se puede  hacer  
 así `npm install -g @angular/cli@8`
+
+![image](https://user-images.githubusercontent.com/108347770/177549634-5959678d-dd79-4c5d-b586-0795742c2bb8.png)  
+![image](https://user-images.githubusercontent.com/108347770/177549686-a0066463-6c32-40eb-b287-671c8f02bf4f.png)  
+Vemos que con el `ng v` nos muestra la versión de angular y la versión de Node.
   
 # ***3) php v7.2***  
   
