@@ -98,7 +98,7 @@ Una posible solución para este error 1416f086: SSL routines  es simular el cert
 
 Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/cacert.pem) que se muestra en el video
   
-[![image](https://user-images.githubusercontent.com/108347770/177407147-632aa74a-9c67-4b12-bee3-e5bb7267cb5e.png)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
+[![image](https://i9.ytimg.com/vi/SQ3A16zNH5w/mqdefault.jpg?sqp=CLCPnJYG&rs=AOn4CLB3Yp18bViQjGS3ukn0ToF5scLBAQ)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
   
 ## Ajustar la memoria de php  
 Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que nos indica que se supero el límite de memoria asignado para php solo debemos ir al php.ini y buscar memory_limit y ajustarlo. 
