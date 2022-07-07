@@ -56,15 +56,15 @@ npm install -g @angular/cli@8
 Para descargar una versión anterior de php debemos ingresar en [este enlace](https://windows.php.net/download/) y seleccionar la versión que necesitamos. En este caso es la versión 7.2
   
 * Cuando descargue el archivo comprimido, se debe descomprimir y cambiarle el nombre (con este formato: php7.8.3), posteriormente lo copiamos al disco local C: y posteriormente copiamos la dirección de nuestra carpeta php, para agregarla a la variables de entorno.
-  
+   
 * Abrimos las variables de entorno de nuestro sistema operativo, en el apartado de variables del sistema buscamos la variable path y le damos editar, esto nos abre una nueva ventana emergente, ahí debemos darle nuevo y copiar la dirección de la carpeta php que creamos en el disco local C:.
-  
+   
 * Desde el cmd ejecutamos el comando `php -v` para validar la versión que instalamos.
-
   
+   
 [![image](https://user-images.githubusercontent.com/108347770/177323921-c4d10c1c-ac4f-4f31-9a94-38a456f96bb7.png)](https://www.youtube.com/watch?v=pkevrpqefnw)
-  
-
+   
+   
 # ***5) Composer v 1.1***  
   
 Para instalar composer lo podemos hacer desde su [página oficial](https://getcomposer.org/)  
@@ -72,12 +72,20 @@ Para usar una versión especifica de composer lo pueden hacer con el siguiente c
 ~~~
 composer self-update 1.10.22
 ~~~
-  
-  
-  
-  
-  
    
+   
+   
+      
+   
+   
+   
+      
+   
+   
+   
+   
+   
+    
 # ***CONFIGURACIÓN DEL AMBIENTE DE TRABAJO***
 Con la instalación de los entornos realizados anteriormente debemos comenzar a configurar el ambiente de trabajo de laravel, esta información se encuentra almacenada en unos repositorios de BitBucket.
 Los repositorios los comparte el líder del área de desarrollo, pero en general lo que se debe hacer es [instalar GIT](https://git-scm.com/downloads), para poder clonar el repositorio desde el cmd, se crean las carpetas en el wamp y se clonan como se muestra en el video.
