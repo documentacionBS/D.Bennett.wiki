@@ -73,26 +73,10 @@ Para usar una versión especifica de composer lo pueden hacer con el siguiente c
 composer self-update 1.10.22
 ~~~
    
-   
-   
-      
-   
-   
-   
-      
-   
-   
-   
-   
-   
-    
+     
 # ***CONFIGURACIÓN DEL AMBIENTE DE TRABAJO***
 Con la instalación de los entornos realizados anteriormente debemos comenzar a configurar el ambiente de trabajo de laravel, esta información se encuentra almacenada en unos repositorios de BitBucket.
 Los repositorios los comparte el líder del área de desarrollo, pero en general lo que se debe hacer es [instalar GIT](https://git-scm.com/downloads), para poder clonar el repositorio desde el cmd, se crean las carpetas en el wamp y se clonan como se muestra en el video.
-  
-  
-  
-  
   
   
 # ***Errores frecuentes***
