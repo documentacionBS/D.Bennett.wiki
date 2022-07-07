@@ -82,7 +82,9 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
 [Repositorio de Laravel-Backend](https://bitbucket.org/colegiobennett/bennettsoft-2.0-backend/src/testing/)  
 [Repositorio de .Net](https://bitbucket.org/colegiobennett/bennettsoft-2-backend/src/testing/)  
 [Repositorio de complementos de Angular,Laravel y .Net](https://github.com/documentacionBS/Add-environments)  
-  
+[![image](https://user-images.githubusercontent.com/108347770/177323921-c4d10c1c-ac4f-4f31-9a94-38a456f96bb7.png)](https://youtu.be/SQ3A16zNH5w)
+   
+   
   
 # ***Errores frecuentes***
   
