@@ -94,7 +94,10 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
   
 Ya con los repositorios clonados, lo que basta es verificar que tengamos todo los componentes necesarios para que el código compile, recuerde que se trabaja con php, angular y .Net. Este proceso lo hacemos como se muestra en el video. 
    
-   
+## ***Bases de datos***
+  
+Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), MySql y [DBeaver](https://dbeaver.io/download/) para manipularlas. A continuación, se deja un video donde se explica el procedimiento a seguir.
+
   
 # ***Errores frecuentes***
   
