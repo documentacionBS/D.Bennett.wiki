@@ -96,7 +96,8 @@ Ya con los repositorios clonados, lo que basta es verificar que tengamos todo lo
    
 ## ***Bases de datos***
   
-Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), MySql y [DBeaver](https://dbeaver.io/download/) para manipularlas. A continuación, se deja un video donde se explica el procedimiento a seguir.
+Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), MySql y [DBeaver](https://dbeaver.io/download/) para manipularlas. A continuación, se deja un video donde se explica el procedimiento a seguir.  
+Los archivos de mysql.bat y postgresql.bat que se muestran en el video los envía el líder de desarrollo.
 
   
 # ***Errores frecuentes***
