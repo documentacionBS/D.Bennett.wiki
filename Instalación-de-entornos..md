@@ -112,7 +112,7 @@ SELECT * FROM mail_notification mn;
   
 En el momento de ejecutar el composer, es importante ejecutar el comando composer diagnose para conocer el estado de la aplicación, en este paso es común encontrarse con el siguiente error:  
   
-![image](https://user-images.githubusercontent.com/108347770/176926966-4d5aa59d-18e7-4870-824e-60f499f78419.png)
+![image](https://i9.ytimg.com/vi_webp/Qm1-Xz4ccrU/mqdefault.webp?v=62c49907&sqp=CIDdsZYG&rs=AOn4CLCF40CsJn8IcbtJdcIXr8mxn6znww)
   
 Una posible solución para este error 1416f086: SSL routines  es simular el certificado desde la carpeta del WampServer que se encuentra en nuestro disco local C:, esto se puede hacer agregando el siguiente archivo. A continuación se muestra el paso a paso:
 
