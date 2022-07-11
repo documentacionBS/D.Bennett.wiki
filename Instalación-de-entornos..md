@@ -71,7 +71,11 @@ Para instalar composer lo podemos hacer desde su [página oficial](https://getco
 Para usar una versión especifica de composer lo pueden hacer con el siguiente comando desde el cmd:  
 ~~~
 composer self-update 1.10.22
-~~~
+~~~  
+  
+# ***6) .Net v5.0.408*** 
+  
+Para trabajr con .net debemos utilizar la v5.0 que se encuentra en [este enlace](https://dotnet.microsoft.com/en-us/download/dotnet/5.0), ejecutamos el instalador haciendo click en siguiente en todos los pasos.
    
      
 # ***CONFIGURACIÓN DEL AMBIENTE DE TRABAJO***
