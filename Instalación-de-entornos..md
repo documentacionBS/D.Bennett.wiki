@@ -75,6 +75,8 @@ composer self-update 1.10.22
    
      
 # ***CONFIGURACIÓN DEL AMBIENTE DE TRABAJO***
+  
+## Clonar repositorios de BitBucket.
 Con la instalación de los entornos realizados anteriormente debemos comenzar a configurar el ambiente de trabajo de laravel, esta información se encuentra almacenada en unos repositorios de BitBucket.
 Los repositorios los comparte el líder del área de desarrollo, pero en general lo que se debe hacer es [instalar GIT](https://git-scm.com/downloads), para poder clonar el repositorio desde el cmd, se crean las carpetas en el wamp y se clonan como se muestra en el video.
 
@@ -84,7 +86,7 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
 [Repositorio de complementos de Angular,Laravel y .Net](https://github.com/documentacionBS/Add-environments)  
 [![image](https://user-images.githubusercontent.com/108347770/177823495-74aa6ff0-5b85-4841-afc5-8d1b4d67277f.png)](https://youtu.be/SQ3A16zNH5w)  
   
-## ***Configuración de las bases de datos***
+## ***Agregar los entornos de trabajo a nuestro PC***
    
    
   
