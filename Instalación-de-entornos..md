@@ -83,12 +83,16 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
   
 Ya con los repositorios clonados, lo que basta es verificar que tengamos todo los componentes necesarios para que el código compile, recuerde que se trabaja con php, angular y .Net. Este proceso lo hacemos como se muestra en el video. 
    
+[![image](https://i9.ytimg.com/vi_webp/Q1BB5NjSEPg/mqdefault.webp?sqp=CIDdsZYG&rs=AOn4CLCqGBp7tbP9Qa1-DN1g_S4te783QQ)](https://youtu.be/Q1BB5NjSEPg)  
+  
+
 ## ***Bases de datos***
   
 Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), MySql y [DBeaver](https://dbeaver.io/download/) para manipularlas. A continuación, se deja un video donde se explica el procedimiento a seguir.  
 Los archivos de mysql.bat y postgresql.bat que se muestran en el video los envía el líder de desarrollo.
   
-[![image](https://i9.ytimg.com/vi_webp/Q1BB5NjSEPg/mqdefault.webp?sqp=CIDdsZYG&rs=AOn4CLCqGBp7tbP9Qa1-DN1g_S4te783QQ)](https://youtu.be/Q1BB5NjSEPg)
+
+[![image](https://i9.ytimg.com/vi_webp/MAZv5wdwsAk/mqdefault.webp?sqp=CMyXspYG&rs=AOn4CLDZmhANzgU_xwM0GaiTXwz051yYFg)](https://youtu.be/MAZv5wdwsAk)
     
 Código utilizado en DBeaver 
 ~~~ 
