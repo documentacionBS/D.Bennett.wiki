@@ -86,7 +86,9 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
 [Repositorio de complementos de Angular,Laravel y .Net](https://github.com/documentacionBS/Add-environments)  
 [![image](https://user-images.githubusercontent.com/108347770/177823495-74aa6ff0-5b85-4841-afc5-8d1b4d67277f.png)](https://youtu.be/SQ3A16zNH5w)  
   
-## ***Agregar los entornos de trabajo a nuestro PC***
+## ***Agregar los entornos de trabajo a nuestro PC***  
+  
+Ya con los repositorios clonados, lo que basta es verificar que tengamos todo los componentes necesarios para que el código compile, recuerde que se trabaja con php, angular y .Net. Este proceso lo hacemos como se muestra en el video. 
    
    
   
