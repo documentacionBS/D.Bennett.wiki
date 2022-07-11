@@ -111,8 +111,12 @@ SELECT * FROM mail_notification mn;
 ## Error 1416f086 SSL  
   
 En el momento de ejecutar el composer, es importante ejecutar el comando composer diagnose para conocer el estado de la aplicación, en este paso es común encontrarse con el siguiente error:  
-  
-  
+   
+```diff 
+- [Composer\Downloader\TransportException] The "https://api.github.com/rate_limit" file could not be downloaded: SSL operation failed with code 1. OpenSSL Error messages:
+error:1416F086:SSL routines:tls_process_server_certificate:certificate verify failed
+```  
+   
 Una posible solución para este error 1416f086: SSL routines  es simular el certificado desde la carpeta del WampServer que se encuentra en nuestro disco local C:, esto se puede hacer agregando el siguiente archivo. A continuación se muestra el paso a paso:
 
 Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/cacert.pem) que se muestra en el video
