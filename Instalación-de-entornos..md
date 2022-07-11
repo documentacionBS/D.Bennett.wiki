@@ -87,6 +87,21 @@ Ya con los repositorios clonados, lo que basta es verificar que tengamos todo lo
   
 Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), MySql y [DBeaver](https://dbeaver.io/download/) para manipularlas. A continuación, se deja un video donde se explica el procedimiento a seguir.  
 Los archivos de mysql.bat y postgresql.bat que se muestran en el video los envía el líder de desarrollo.
+    
+Código utilizado en DBeaver 
+~~~ 
+SELECT * FROM model_version mv ORDER BY id desc; 
+ 
+SELECT * FROM person p ; 
+/* 
+ * UPDATE person SET password = "$2y$10$YM5f1awyHAYSrMpJqL20Be38cyKGvI9vp8PFWmy4b2ypRrtbNpdta" ;  -> Bennett2022* 
+ */ 
+ 
+SELECT * FROM mail_notification mn; 
+/*  
+ * UPDATE mail_notification SET status_id = 0; 
+ */
+~~~  
 
   
 # ***Errores frecuentes***
