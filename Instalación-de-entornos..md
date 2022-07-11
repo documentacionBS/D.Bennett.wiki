@@ -18,8 +18,8 @@ Si presenta el msvcr110.dll en el momento de correr WampServer, puede descargar 
 Sí necesita la versión 7.2.0 debe hacer el cambio en el php.exe del enlace, es decir que debería quedar así:  
 http://wampserver.aviatechno.net/files/php/wampserver3_x64_addon_php7.2.0.exe  
 * Ejecuta el instalador. 
-* Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.
-*También necesitamos agregar la versión 5.7.26 de MySql, esto lo podemos hacer de la misma manera que con php
+* Debe de tener instalado el redistributable para Visual Studio que corresponda. En el caso de la versión 7.2.0 es del 2017.  
+* También necesitamos agregar la versión 5.7.26 de MySql, esto lo podemos hacer de la misma manera que con php
 https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/Addons/Mysql/
 https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/Addons/Mysql/wampserver3_x64_addon_mysql5.7.26.exe/download
 
