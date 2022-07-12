@@ -110,7 +110,7 @@ SELECT * FROM mail_notification mn;
 ~~~  
 
   
-# ***Errores frecuentes***
+# ****Errores frecuentes***
   
 ## Error 1416f086 SSL  
   
