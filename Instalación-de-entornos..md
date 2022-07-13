@@ -113,7 +113,8 @@ SELECT * FROM mail_notification mn;
  * UPDATE mail_notification SET status_id = 0; 
  */
 ~~~  
-
+  
+Sí no carga la información de la base de datos en DBeaver debe revisar que el parámetro que esta en set database corresponda a la base de datos que esta creando, sí esto no le funciona debe revisar su versión de MySql.
   
 # ****Errores frecuentes***
   
