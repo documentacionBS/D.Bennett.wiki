@@ -69,7 +69,8 @@ Para trabajr con .net debemos utilizar la v5.0 que se encuentra en [este enlace]
      
 # 6)DBeaver 
   
-[Dbeaver](https://dbeaver.io/download/) es un software para administrar bases de datos es compatible con cualquier DB.
+[Dbeaver](https://dbeaver.io/download/) es un software para administrar bases de datos es compatible con cualquier DB. Mediante este software se lleva el control de las diferentes bases de datos de BennettSoft.  
+  
   
 # ***CONFIGURACIÓN DEL AMBIENTE DE TRABAJO***
   
