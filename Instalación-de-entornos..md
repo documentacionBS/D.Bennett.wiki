@@ -88,7 +88,7 @@ Los repositorios los comparte el líder del área de desarrollo, pero en general
   
 Ya con los repositorios clonados, lo que basta es verificar que tengamos todo los componentes necesarios para que el código compile, recuerde que se trabaja con php, angular y .Net. Este proceso lo hacemos como se muestra en el video. 
    
-[![image](https://i9.ytimg.com/vi_webp/Q1BB5NjSEPg/mqdefault.webp?sqp=CIDdsZYG&rs=AOn4CLCqGBp7tbP9Qa1-DN1g_S4te783QQ)](https://youtu.be/Q1BB5NjSEPg)  
+[![image](https://user-images.githubusercontent.com/108347770/178983115-83d64e7f-ccc3-43cf-87b1-c7140a2f1bff.jpg)](https://youtu.be/Q1BB5NjSEPg)  
   
 
 ## ***Bases de datos***
@@ -97,7 +97,7 @@ Las bases de datos se trabajan con [PostgreSQL V.10](https://www.enterprisedb.co
 Los archivos de mysql.bat y postgresql.bat que se muestran en el video los envía el líder de desarrollo.
   
 
-[![image](https://i9.ytimg.com/vi_webp/MAZv5wdwsAk/mqdefault.webp?sqp=CMyXspYG&rs=AOn4CLDZmhANzgU_xwM0GaiTXwz051yYFg)](https://youtu.be/MAZv5wdwsAk)
+[![image](https://user-images.githubusercontent.com/108347770/178982811-575402a0-d83a-40ce-8b33-59302a813b4f.jpg)](https://youtu.be/MAZv5wdwsAk)
     
 Código utilizado en DBeaver 
 ~~~ 
@@ -131,7 +131,7 @@ Una posible solución para este error 1416f086: SSL routines  es simular el cert
 
 Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/cacert.pem) que se muestra en el video
   
-[![image](https://i9.ytimg.com/vi_webp/Qm1-Xz4ccrU/mqdefault.webp?v=62c49907&sqp=CIDdsZYG&rs=AOn4CLCF40CsJn8IcbtJdcIXr8mxn6znww)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
+[![image](https://user-images.githubusercontent.com/108347770/178982964-89f63bff-29d2-4980-be6a-18fb9f8f3527.jpg)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
   
 ## Ajustar la memoria de php  
 Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que nos indica que se supero el límite de memoria asignado para php solo debemos ir al php.ini y buscar memory_limit y ajustarlo. 
