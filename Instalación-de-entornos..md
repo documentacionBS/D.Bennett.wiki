@@ -134,8 +134,9 @@ Con este enlace puede descargar el archivo [cacert.pem](https://curl.haxx.se/ca/
 [![image](https://user-images.githubusercontent.com/108347770/178982964-89f63bff-29d2-4980-be6a-18fb9f8f3527.jpg)](https://www.youtube.com/watch?v=Qm1-Xz4ccrU)
   
 ## Ajustar la memoria de php  
-Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que nos indica que se supero el límite de memoria asignado para php solo debemos ir al php.ini y buscar memory_limit y ajustarlo. 
+Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que nos indica que se supero el límite de memoria asignado para php solo debemos ir al php.ini y buscar memory_limit y asignarle un valor de -1, esto hará que tenga un espacio de memoria ilimitado.  
   
 ## Paquetes composer/php  
+  
 ![image](https://user-images.githubusercontent.com/108347770/177829195-c813265b-322a-4ac5-89a4-160038c14373.png)
 
