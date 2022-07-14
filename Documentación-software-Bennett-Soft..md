@@ -1,5 +1,5 @@
 A continuación podrá encontrar una guía de instalación y manejo de los entornos de trabajo del software Bennett Soft.  
-Esto se hace con el objetivo de optimizar procesos durante la etapa de desarrollo de diferentes funciones, puesto que se busca que el lector tenga una idea clara de los ambientes de trabajo y que versiones debe de instalar.  
+Esto se hace con el objetivo de optimizar procesos durante la etapa de desarrollo de diferentes funciones, se busca que el lector tenga una idea clara de los ambientes de trabajo y que versiones debe de instalar.  
   
   
 Actualmente se trabaja con los siguientes entornos de trabajo:  
