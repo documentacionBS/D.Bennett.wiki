@@ -3,5 +3,5 @@ Por lo tanto, en esta sección se encuentran las solicitudes más comunes y paso
   
 # p1
   
-#p1.2
+## p1.2
   
