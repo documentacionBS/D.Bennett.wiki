@@ -11,10 +11,15 @@ En terminos generales el proceso para dar soporte a las solicitudes realizadas s
   
 Los tickets es una herramienta que le permite al personal del colegio realizar solicitudes de soporte, estos se pueden ver reflejados en Bennettsoft y en tu correo institucional de la siguiente manera:  
   
-
+### Notificación en Bennettsoft  
 ![image](https://user-images.githubusercontent.com/108347770/183126874-7b1ad80a-c403-4d5b-ba1f-fca1b178bcc1.png)  
   
+  
+### Formato del correo.  
 ![image](https://user-images.githubusercontent.com/108347770/183127117-23d28d76-7d6d-485f-9659-f9881cdfb2ca.png)  
+  
+
+###  Formato del ticket en Bennettsoft.  
   
 ![image](https://user-images.githubusercontent.com/108347770/183127853-8522944a-be76-46cc-a305-596f05c053cb.png)  
 
