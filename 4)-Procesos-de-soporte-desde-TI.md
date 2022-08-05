@@ -29,3 +29,4 @@ Los tickets es una herramienta que le permite al personal del colegio realizar s
 ![image](https://user-images.githubusercontent.com/108347770/183151274-911b4932-472b-49b8-8035-571e093088e4.png)  
   
   
+## Modificar cargos en Bennettsoft
