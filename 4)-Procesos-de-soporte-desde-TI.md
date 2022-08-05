@@ -24,3 +24,8 @@ Los tickets es una herramienta que le permite al personal del colegio realizar s
 ![image](https://user-images.githubusercontent.com/108347770/183127853-8522944a-be76-46cc-a305-596f05c053cb.png)  
 
   
+### Este proceso se puede observar en el área de mis tickets asignados.  
+  
+![image](https://user-images.githubusercontent.com/108347770/183151274-911b4932-472b-49b8-8035-571e093088e4.png)  
+  
+  
