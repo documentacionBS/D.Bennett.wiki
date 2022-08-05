@@ -3,8 +3,19 @@ Por lo tanto, en esta sección se encuentran las solicitudes más comunes y paso
   
 ## Procedimiento.  
   
-En terminos generales el proceso para dar soporte a las solicitudes realizadas son muy similares, en el vídeo que se deja a continuación se puede observar que en Drive hay una carpeta con todos los queries para cada solicitud, en cada caso hay que que modificar los id o los parámetros necesarios, esto lo podemos hacer desde el DBeaver dónde ya tenemos conectadas las bases de datos. En Bennett Soft el personal del colegio cuenta con el módulo de mesa de ayuda mediante el cual pueden hacer unos tickets con solicitudes de soporte, aquí se específica que campos se desean modificar, es importante tener en cuenta que sí la información en Bennett Soft tiene el martillo morado indicando que el documento ya fue emitido, este no se debe modificar puesto que es información que ya fue enviada a la DIAN y/o otras autoridades compententes.
+En terminos generales el proceso para dar soporte a las solicitudes realizadas son muy similares, en el vídeo que se deja a continuación se puede observar que en Drive hay una carpeta con todos los queries para cada solicitud, en cada caso hay que que modificar los id o los parámetros necesarios, esto lo podemos hacer desde el DBeaver dónde ya tenemos conectadas las bases de datos. En Bennett Soft el personal del colegio cuenta con el módulo de mesa de ayuda mediante el cual pueden hacer unos tickets con solicitudes de soporte, aquí se específica que campos se desean modificar, es importante tener en cuenta que sí la información en Bennett Soft tiene el martillo morado indicando que el documento ya fue emitido, este no se debe modificar puesto que es información que ya fue enviada a la DIAN y/o otras autoridades competentes.
   
-[![image](https://user-images.githubusercontent.com/108347770/180851683-e4a2922e-92b9-494a-bf83-52c02a43bc3b.png)](https://youtu.be/Zxny8CMJ_Xc)
+[![image](https://user-images.githubusercontent.com/108347770/180851683-e4a2922e-92b9-494a-bf83-52c02a43bc3b.png)](https://youtu.be/Zxny8CMJ_Xc)  
+  
+## Tickets.  
+  
+Los tickets es una herramienta que le permite al personal del colegio realizar solicitudes de soporte, estos se pueden ver reflejados en Bennettsoft y en tu correo institucional de la siguiente manera:  
+  
+
+![image](https://user-images.githubusercontent.com/108347770/183126874-7b1ad80a-c403-4d5b-ba1f-fca1b178bcc1.png)  
+  
+![image](https://user-images.githubusercontent.com/108347770/183127117-23d28d76-7d6d-485f-9659-f9881cdfb2ca.png)  
+  
+![image](https://user-images.githubusercontent.com/108347770/183127853-8522944a-be76-46cc-a305-596f05c053cb.png)  
 
   
