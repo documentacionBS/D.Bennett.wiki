@@ -33,4 +33,4 @@ Los tickets es una herramienta que le permite al personal del colegio realizar s
   
 Para realizar este proceso, debemos ingresar a Bennettsoft en el apartado Laboral, cargos y esto nos despliega una lista con todos los cargos cargados en el software, aquí se puede modificar, eliminar o agregar cargos dependiendo de la solicitud. Recordemos, que estos cargos se utilizan para la generación de los contratos laborales.  
   
-![image](https://user-images.githubusercontent.com/108347770/183421849-20579b4c-b132-4579-8a19-46576b101dcf.png)
+![image](https://user-images.githubusercontent.com/108347770/183422345-b9f3ed0d-b2c7-4257-becb-be1ce713484d.png)
