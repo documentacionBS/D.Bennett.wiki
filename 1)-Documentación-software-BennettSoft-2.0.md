@@ -1,4 +1,4 @@
-A continuación podrá encontrar una guía de instalación y manejo de los entornos de trabajo del software Bennett Soft.  
+A continuación podrá encontrar una guía de instalación y manejo de los entornos de trabajo del software BennettSoft.  
 Esto se hace con el objetivo de optimizar procesos durante la etapa de desarrollo de diferentes funciones, se busca que el lector tenga una idea clara de los ambientes de trabajo y que versiones debe de instalar.  
   
   
