@@ -139,4 +139,7 @@ Sí en el momento de crear un nuevo proyecto de laravel, te sale un error que no
 ## Paquetes composer/php  
   
 ![image](https://user-images.githubusercontent.com/108347770/177829195-c813265b-322a-4ac5-89a4-160038c14373.png)
+  
+  
+![image](https://user-images.githubusercontent.com/108347770/177829195-c813265b-322a-4ac5-89a4-160038c14373.png)
 
